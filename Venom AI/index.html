@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venom</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { background: transparent; overflow: hidden; }
+
+      @keyframes pulse {
+        0%,100% { opacity: .3; transform: scale(.8); }
+        50%      { opacity: 1;  transform: scale(1.1); }
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(6px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes flicker {
+        0%,100% { opacity: 1; }
+        93%     { opacity: .92; }
+        94%     { opacity: 1; }
+        97%     { opacity: .95; }
+        98%     { opacity: 1; }
+      }
+
+      .dot1 { animation: pulse 1.2s ease-in-out infinite 0s; }
+      .dot2 { animation: pulse 1.2s ease-in-out infinite .2s; }
+      .dot3 { animation: pulse 1.2s ease-in-out infinite .4s; }
+
+      ::-webkit-scrollbar { width: 3px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #333; border-radius: 2px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

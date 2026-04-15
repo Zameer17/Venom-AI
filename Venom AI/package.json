@@ -1,0 +1,40 @@
+{
+  "name": "venom",
+  "version": "1.0.0",
+  "description": "Venom - Personal AI Assistant",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "electron": "set NODE_ENV=development && electron .",
+    "start": "concurrently \"vite\" \"electron .\"",
+    "package": "electron-builder"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.2",
+    "axios": "^1.6.0",
+    "electron-store": "^8.1.0",
+    "framer-motion": "^11.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "concurrently": "^8.2.0",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0",
+    "vite": "^6.2.0",
+    "vite-plugin-electron": "^0.28.0"
+  },
+  "build": {
+    "appId": "com.venom.assistant",
+    "productName": "Venom",
+    "win": {
+      "target": "nsis",
+      "icon": "src/assets/icons/venom.ico"
+    },
+    "nsis": {
+      "runAfterFinish": true
+    }
+  }
+}
